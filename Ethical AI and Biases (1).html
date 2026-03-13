@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethical AI and Biases</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px;
+        }
+        header {
+            background: #0f2027; /* Fallback for old browsers */
+            background: -webkit-linear-gradient(to right, #2c5364, #203a43, #0f2027);
+            background: linear-gradient(to right, #2c5364, #203a43, #0f2027);
+            color: white;
+            padding-top: 30px;
+            min-height: 70px;
+            border-bottom: #e8491d 3px solid;
+            text-align: center;
+            border-radius: 8px 8px 0 0;
+        }
+        header h1 {
+            margin: 0;
+            padding-bottom: 10px;
+            font-size: 2.5em;
+        }
+        .box {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        }
+        .box h2 {
+            color: #2c5364;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+        .flex-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        .flex-item {
+            flex: 1;
+            background: #eef2f3;
+            padding: 15px;
+            border-radius: 5px;
+        }
+        .alert {
+            background-color: #ffebee;
+            border-left: 5px solid #f44336;
+            padding: 15px;
+            margin-top: 15px;
+        }
+        .alert h3 {
+            margin-top: 0;
+            color: #d32f2f;
+        }
+        a {
+            color: #e8491d;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        ul {
+            padding-left: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Breaking the Bias: Diversity in AI</h1>
+            <p>Understanding the Ethical Implications of Artificial Intelligence</p>
+        </header>
+
+        <div class="box">
+            <h2>1. What is Artificial Intelligence?</h2>
+            <p>The simulation of human intelligence in machines that are designed to think, learn, and reason similarly to humans is known as artificial intelligence (AI). It includes natural language processing, which allows machines to comprehend and produce human language, and machine learning, which uses algorithms to find patterns in data.</p>
+        </div>
+
+        <div class="flex-container">
+            <div class="box flex-item">
+                <h2>2. Common Uses of AI</h2>
+                <ul>
+                    <li><strong>Healthcare:</strong> Disease prediction, analyzing medical imaging, and personalized treatment plans.</li>
+                    <li><strong>Transportation:</strong> Autonomous vehicles and real-time traffic flow optimization.</li>
+                    <li><strong>Finance:</strong> Algorithmic trading, credit scoring, and fraud detection.</li>
+                    <li><strong>Daily Life:</strong> Virtual assistants (Siri, Alexa) and recommendation algorithms (Netflix, Spotify).</li>
+                </ul>
+            </div>
+
+            <div class="box flex-item">
+                <h2>3. The Diversity Issue in AI</h2>
+                <p>AI systems are not objective if you do not give them data, they work wiith datas. This brings us to the data science's basic principal.: <strong>"Garbage In, Garbage Out"</strong>. If an AI is trained on historical data which contains human prejudices, the AI will Learn and automate those prejudices.</p>
+                <div class="alert">
+                    <h3>Real-World Consequences</h3>
+                    <p>A lack of diversity in both the training data and the engineering teams leads to biased outcomes, like facial recognition software's are failing to identify people with darker skin tones accurately, or hiring algorithms directly penalizes female candidates.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <h2>4. Solutions: Building Ethical AI</h2>
+            <ul>
+                <li><strong>Diverse Datasets:</strong> Ensuring training data is inclusive, balanced with non-biased data sets, and representative of all demographics.</li>
+                <li><strong>Inclusive Teams:</strong> The engineers, developers, and data scientists building AI must come from diverse backgrounds to identify and mitigate biases during the development phase to prevent biases.</li>
+                <li><strong>Algorithmic Audits:</strong> Implementing continuous testing and third party evaluations of AI systems before and after deployment.</li>
+            </ul>
+        </div>
+
+        <div class="box">
+            <h2>5. Resources to Learn More</h2>
+            <ul>
+                <li><strong><a href="https://www.ajl.org/" target="_blank">Algorithmic Justice League (AJL):</a></strong> An organization founded by Joy Buolamwini that combines art and research to illuminate the social implications and harms of artificial intelligence.</li>
+                <li><strong><a href="https://www.netflix.com/title/81328723" target="_blank">"Coded Bias" (Documentary):</a></strong> Explores the fallout of MIT Media Lab researcher Joy Buolamwini’s discovery that facial recognition does not see dark-skinned faces accurately.</li>
+                <li><strong><a href="https://ai.google/responsibility/principles/" target="_blank">Google AI Principles:</a></strong> A commitment to develop AI responsibly and ensure it is socially beneficial.</li>
+                <li><strong><a href="https://www.ibm.com/artificial-intelligence/ethics" target="_blank">IBM AI Ethics:</a></strong> Principles and guidelines for developing trustworthy AI systems.</li>
+            </ul>
+        </div>
+
+        <footer style="text-align: center; margin-top: 20px; color: #777;">
+            <p>&copy; Ethical AI and Biases Project by Demir Alp Tığlı</p>
+        </footer>
+    </div>
+</body>
+</html>
